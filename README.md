@@ -5,7 +5,7 @@ Servo gate;
 
 int red = 2;
 int yellow = 3;
-int green = 4;
+int green = 4; 
 
 int trigPin = 6;
 int echoPin = 7;
